@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://giduklee.github.io/Hangul-typing/sitemap.xml
